@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,60:450A0A,100:B91C1C&height=260&section=header&text=ADNAN%20UMMER&fontSize=64&fontColor=FFFFFF&fontAlignY=42&desc=Full%20Stack%20Developer%20%E2%80%94%20Dubai%2C%20UAE&descSize=18&descAlignY=62&descColor=FCA5A5&stroke=EF4444&strokeWidth=1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,55:450A0A,100:B91C1C&height=200&section=header&text=ADNAN%20UMMER&fontSize=62&fontColor=FFFFFF&fontAlignY=45&desc=Full%20Stack%20Developer%20%E2%80%94%20Dubai%2C%20UAE&descSize=18&descAlignY=72&descColor=FCA5A5&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=EF4444&center=true&vCenter=true&width=650&lines=I+build+marketplaces+and+e-commerce+platforms;Python+%E2%80%A2+Django+%E2%80%A2+FastAPI+%E2%80%A2+React+%E2%80%A2+Next.js;From+client+brief+to+production;Open+to+full+stack+roles+in+the+UAE" alt="Typing SVG" />
 
@@ -31,10 +31,10 @@ I work mostly in **Python and Django** on the backend and **React and Next.js** 
 
 ### `> quick facts`
 
-📍 Dubai, UAE · available immediately
-💼 Full Stack Developer since Nov 2025
-🎓 B.Sc. Computer Applications, 2025
-📜 Certified Python Full Stack, 2025
+📍 Dubai, UAE · available immediately<br/>
+💼 Full Stack Developer since Nov 2025<br/>
+🎓 B.Sc. Computer Applications, 2025<br/>
+📜 Certified Python Full Stack, 2025<br/>
 🗣️ English · Arabic · Hindi · Malayalam · Tamil
 
 </td>
@@ -115,4 +115,4 @@ I work mostly in **Python and Django** on the backend and **React and Next.js** 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:B91C1C,40:450A0A,100:000000&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:B91C1C,45:450A0A,100:000000&height=70&section=footer&text=Thanks%20for%20stopping%20by&fontSize=20&fontColor=FCA5A5&fontAlignY=55" width="100%" />
