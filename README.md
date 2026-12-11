@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:3B82F6&height=210&section=header&text=Adnan%20Ummer&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Dubai%2C%20UAE%20%E2%80%A2%20Open%20to%20Work&descSize=16&descAlignY=56&descColor=dbeafe&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Python+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Next.js;Marketplaces%2C+e-commerce+and+CMS+websites;Based+in+Dubai%2C+UAE;Open+to+new+opportunities" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Python+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Next.js;8+web+apps+%2B+1+Android+app+built;800%2B+automated+tests+written;Based+in+Dubai%2C+UAE;Open+to+new+opportunities" alt="Typing SVG" />
 
 <br/>
 
@@ -24,6 +24,14 @@ I'm a **Full Stack Developer based in Dubai 🇦🇪** who builds marketplaces, 
 I've built **8 web applications and an Android app**, with **800+ automated tests** across the web projects. I like clean APIs, solid test coverage, and websites that clients can update without calling a developer.
 
 > 🟢 **Currently in Dubai and looking for Full Stack / Python Developer roles in the UAE.** Available to join immediately.
+
+<div align="center">
+
+| 🌐 **8** | 📱 **1** | 🧪 **800+** | 🗣️ **6** |
+|:---:|:---:|:---:|:---:|
+| web apps built | Android app | automated tests | languages on one client site |
+
+</div>
 
 ---
 
@@ -175,9 +183,45 @@ I've built **8 web applications and an Android app**, with **800+ automated test
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ Fragrance E-commerce Store
+**Storefront and admin panel · client project**
+
+- 800+ products with **39 REST API endpoints**
+- CSV/XLSX bulk import with preview and validation
+- Verified Razorpay payments, shipping and bundle pricing, and a recommendation quiz
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" />
+
+🔒 *Private client code*
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 MyHelper
+**Android app to control a lost phone by SMS**
+
+- Works even when the phone has no internet
+- 5 password-protected commands: locate, ring, unmute, set screen lock, look up a contact
+- 16 screens
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+
+[**📂 Code**](https://github.com/AdnanUmmer/MyHelper)
+
+</td>
+</tr>
 </table>
 
-**More work:** [Multilingual corporate site](https://github.com/AdnanUmmer/EuroAfrica) (6 languages) · [Lighting catalogue](https://github.com/AdnanUmmer/NCCT) · [B2B wholesale site](https://github.com/AdnanUmmer/Manarat-Al-huda) · [Fintech website](https://github.com/AdnanUmmer/Project_Saleysan) · [Remote phone assistant (Android)](https://github.com/AdnanUmmer/MyHelper)
+**More client work:** [Multilingual corporate site](https://github.com/AdnanUmmer/EuroAfrica) (6 languages, 97 tests) · [Lighting catalogue](https://github.com/AdnanUmmer/NCCT) (59 tests) · [B2B wholesale site](https://github.com/AdnanUmmer/Manarat-Al-huda) · [Fintech website](https://github.com/AdnanUmmer/Project_Saleysan)
+
+---
+
+## 🔭 Up Next
+
+**Multi-tenant helpdesk platform (planned):** a support-ticket system with live updates and role-based dashboards, built with React, Node.js, Express and PostgreSQL.
 
 ---
 
@@ -190,6 +234,17 @@ I've built **8 web applications and an Android app**, with **800+ automated test
 | 🔐 **Security** | JWT, OAuth 2.0, two-factor login, encryption |
 | 🧪 **Testing** | Automated tests for payments, permissions and forms |
 | 🚢 **Shipping to production** | Docker, CI/CD, VPS deployment, production fixes |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://streak-stats.demolab.com?user=AdnanUmmer&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdnanUmmer&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6" alt="Top languages" />
+
+</div>
 
 ---
 
