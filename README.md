@@ -237,27 +237,6 @@ I've built **8 web applications and an Android app**, with **800+ automated test
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://streak-stats.demolab.com?user=AdnanUmmer&background=0D0D0D&ring=DC2626&fire=EF4444&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EF4444&sideLabels=EF4444&dates=9CA3AF&stroke=7F1D1D&hide_border=true&border_radius=10" alt="GitHub streak" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdnanUmmer&layout=compact&bg_color=0D0D0D&title_color=EF4444&text_color=FFFFFF&hide_border=true&border_radius=10&langs_count=6" alt="Top languages" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdnanUmmer&bg_color=0D0D0D&color=FFFFFF&line=DC2626&point=EF4444&area=true&area_color=7F1D1D&title_color=EF4444&hide_border=true&radius=10" alt="Contribution activity graph" />
-
-</div>
-
----
-
 ## 🤝 Let's Work Together
 
 📍 **Based in Dubai, UAE** and open to **full-time roles** and **freelance projects**.
